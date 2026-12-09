@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogo & Ordini Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Fraunces:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div id="announcementMount"></div>
+  <div id="headerMount"></div>
+
+  <main>
+    <div id="heroSliderMount"></div>
+
+    <div class="container">
+      <div class="categories-strip" id="homeCategoriesStrip"></div>
+    </div>
+
+    <section class="section-block" id="bestsellersSection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" id="secBestKicker"></div>
+            <h2 class="section-title" id="secBestTitle"></h2>
+          </div>
+          <a href="catalogo.html" class="btn btn-outline" id="secBestCta"></a>
+        </div>
+        <div class="products-grid" id="bestsellersGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-block section-alt" id="noveltySection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" id="secNovKicker"></div>
+            <h2 class="section-title" id="secNovTitle"></h2>
+          </div>
+          <a href="catalogo.html?tag=novelty" class="btn btn-outline" id="secNovCta"></a>
+        </div>
+        <div class="products-grid" id="noveltyGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-block" id="offersSection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" id="secOffKicker"></div>
+            <h2 class="section-title" id="secOffTitle"></h2>
+          </div>
+          <a href="catalogo.html?tag=offerta" class="btn btn-outline" id="secOffCta"></a>
+        </div>
+        <div class="products-grid" id="offersGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footerMount"></div>
+  <div id="drawerMount"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

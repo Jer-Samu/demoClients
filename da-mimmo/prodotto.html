@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dettaglio Articolo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+  <div id="announcementMount"></div>
+  <div id="headerMount"></div>
+
+  <main class="container">
+    <div style="padding-top:22px;">
+      <a href="catalogo.html" style="font-size:0.88rem;font-weight:600;color:var(--text-muted);" id="backToCatalogLink">← Torna al catalogo</a>
+    </div>
+
+    <div id="productDetailMount"></div>
+
+    <section class="section-block" style="border-top:1px solid var(--border);">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker" id="relKicker"></div>
+          <h2 class="section-title" id="relTitle"></h2>
+        </div>
+      </div>
+      <div class="products-grid" id="relatedProductsGrid"></div>
+    </section>
+  </main>
+
+  <div id="footerMount"></div>
+  <div id="drawerMount"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
