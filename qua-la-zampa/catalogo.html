@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogo Completo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+  <div id="announcementMount"></div>
+  <div id="headerMount"></div>
+
+  <main>
+    <div class="page-banner">
+      <div class="container">
+        <div class="section-kicker" id="catBannerKicker"></div>
+        <h1 class="section-title" id="catBannerTitle"></h1>
+      </div>
+    </div>
+
+    <div class="catalog-layout">
+      <aside class="filter-sidebar" id="catalogFilters"></aside>
+
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:12px;">
+          <span id="catalogCountLabel" style="font-weight:600;color:var(--text-muted);font-size:0.9rem;"></span>
+          <select id="catalogSortSelect" class="variant-select" style="width:auto;margin:0;">
+            <option value="default">Ordina per: Consigliati</option>
+            <option value="price-asc">Prezzo: dal più basso</option>
+            <option value="price-desc">Prezzo: dal più alto</option>
+          </select>
+        </div>
+        <div class="products-grid" id="catalogProductsGrid"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <div id="drawerMount"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
