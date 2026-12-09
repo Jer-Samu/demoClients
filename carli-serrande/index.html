@@ -3,85 +3,323 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Carli Serrande S.N.C. | Serrande, Basculanti e Pronto Intervento a Ferrara</title>
+  <meta name="description" content="Installazione, riparazione e motorizzazione serrande, basculanti garage, cancelli e inferriate di sicurezza a Ferrara e provincia. Pronto intervento rapido." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body data-page="home">
-  <div id="site-header"></div>
+<body>
 
-  <main class="page-shell">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="reveal">
-          <div class="status-pill" id="live-status">
-            <span class="dot"></span>
-            <span id="status-text">Verifica stato...</span>
+  <!-- TOP BAR URGENZE -->
+  <div class="top-alert">
+    <div class="container top-alert__inner">
+      <span class="top-alert__badge">PRONTO INTERVENTO FERRARA E PROVINCIA</span>
+      <span class="top-alert__text">Serranda bloccata o molla rotta? Uscita tecnica rapida per negozi, garage e aziende.</span>
+      <a href="tel:+39336903131" class="top-alert__call">Chiama ora: 336 903 131</a>
+    </div>
+  </div>
+
+  <!-- HEADER / NAVIGAZIONE 4 PAGINE -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-route="home">
+        <span class="brand__mark" aria-hidden="true">CS</span>
+        <span class="brand__copy">
+          <strong>CARLI SERRANDE</strong>
+          <small>S.N.C. • FERRARA</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
+        <a href="#home" class="nav-link active" data-route="home">Home</a>
+        <a href="#servizi" class="nav-link" data-route="servizi">Servizi & Lavorazioni</a>
+        <a href="#azienda" class="nav-link" data-route="azienda">Chi Siamo</a>
+        <a href="#preventivo" class="nav-link nav-link--cta" data-route="preventivo">Preventivo Rapido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="appMain">
+
+    <!-- ==================== PAGINA 1: HOME ==================== -->
+    <section class="page-view active" id="page-home">
+      <div class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="eyebrow">CARPENTERIA METALLICA E CHIUSURE DI SICUREZZA</div>
+            <h1>Serrande, basculanti e automazioni su misura a Ferrara.</h1>
+            <p class="hero__lead">
+              Dalla riparazione urgente della serranda del negozio all’installazione di basculanti motorizzate, cancelli e inferriate antintrusione: lavorazioni solide, ricambi sempre pronti e assistenza diretta senza intermediari.
+            </p>
+            <div class="hero__actions">
+              <a href="#preventivo" class="btn btn--primary" data-route="preventivo">Richiedi Preventivo su WhatsApp</a>
+              <a href="tel:+39336903131" class="btn btn--outline">Chiama 336 903 131</a>
+            </div>
+            <div class="hero__trust">
+              <div><strong>4.8 ★</strong><span>Valutazione clienti</span></div>
+              <div><strong>Ferrara</strong><span>Copertura città e provincia</span></div>
+              <div><strong>Su misura</strong><span>Privati, negozi e capannoni</span></div>
+            </div>
           </div>
-          <h1 id="hero-title"></h1>
-          <p class="hero-sub" id="hero-sub"></p>
-          <div class="hero-actions">
-            <a href="contatti.html" class="btn btn-primary" id="hero-cta-primary"></a>
-            <a href="servizi.html" class="btn btn-ghost" id="hero-cta-secondary"></a>
-          </div>
-          <div class="stats-strip" id="hero-stats"></div>
+
+          <aside class="hero-card" aria-label="Scheda intervento veloce">
+            <div class="hero-card__header">
+              <span>INTERVENTO DIRETTO</span>
+              <span class="status-dot">Operativi</span>
+            </div>
+            <h2>Hai un problema con una chiusura metallica?</h2>
+            <p>Seleziona il tipo di esigenza e inviaci subito una richiesta su WhatsApp (puoi allegare anche una foto della serranda o del motore).</p>
+            <ul class="hero-card__list">
+              <li>Sblocco serrande negozi e box auto</li>
+              <li>Sostituzione molle, rulli, cinghie e serrature</li>
+              <li>Motorizzazione serrande manuali esistenti</li>
+              <li>Nuove installazioni zincate, microforate o coibentate</li>
+            </ul>
+            <a href="#preventivo" class="btn btn--primary btn--full" data-route="preventivo">Compila Scheda Rapida →</a>
+          </aside>
         </div>
+      </div>
 
-        <div class="reveal">
-          <div class="image-frame">
-            <img id="hero-image" src="" alt="" />
-            <div class="floating-card">
-              <div>
-                <span class="fc-label" id="fc-label"></span>
-                <strong id="fc-title"></strong>
+      <!-- ANTEPRIMA SERVIZI -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow eyebrow--dark">COSA REALIZZIAMO</span>
+              <h2>Soluzioni robuste per attività commerciali, garage e abitazioni</h2>
+            </div>
+            <a href="#servizi" class="link-arrow" data-route="servizi">Vedi tutte le lavorazioni →</a>
+          </div>
+
+          <div class="cards-grid" id="homeServicesPreview"></div>
+        </div>
+      </section>
+
+      <!-- PERCHÉ SCEGLIERCI -->
+      <section class="section section--dark">
+        <div class="container split-grid">
+          <div>
+            <span class="eyebrow">AFFIDABILITÀ ARTIGIANA</span>
+            <h2>Un unico referente tecnico dal sopralluogo al collaudo finale.</h2>
+            <p class="text-muted-light">
+              Quando una serranda si blocca all’apertura del negozio o un portone basculante non chiude la sera, servono tempi certi e ricambi compatibili subito a bordo furgone.
+            </p>
+            <div class="feature-rows">
+              <div class="feature-row">
+                <span class="feature-row__num">01</span>
+                <div>
+                  <h3>Diagnostica chiara prima di intervenire</h3>
+                  <p>Valutiamo se conviene riparare o sostituire il componente, con preventivo trasparente senza sorprese.</p>
+                </div>
               </div>
-              <a href="contatti.html" class="btn btn-primary btn-sm" id="fc-cta"></a>
+              <div class="feature-row">
+                <span class="feature-row__num">02</span>
+                <div>
+                  <h3>Automazioni e radiocomandi certificati</h3>
+                  <p>Installazione motori tubolari o centrali, fotocellule di sicurezza, sblocco esterno con blindino e telecomandi.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <span class="feature-row__num">03</span>
+                <div>
+                  <h3>Manutenzione periodica per condomini e aziende</h3>
+                  <p>Controllo tensionamento molle, lubrificazione guide e verifica dispositivi di sicurezza a norma.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote-box">
+            <span class="eyebrow eyebrow--dark">preventivo senza impegno</span>
+            <h3>Inviaci misure indicative o una foto su WhatsApp</h3>
+            <p>Ti rispondiamo rapidamente con una prima valutazione tecnica e fissiamo eventuale sopralluogo gratuito a Ferrara e dintorni.</p>
+            <div class="quote-box__meta">
+              <div><strong>Telefono / WhatsApp:</strong> 336 903 131</div>
+              <div><strong>Zona operativa:</strong> Ferrara, Bondeno, Cento, Copparo, Vigarano e provincia</div>
+              <div><strong>Orari:</strong> Lun – Ven 08:00–12:30 / 14:30–18:30 (Urgenze su chiamata)</div>
+            </div>
+            <a href="#preventivo" class="btn btn--primary btn--full" data-route="preventivo">Prepara Messaggio WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGINA 2: SERVIZI ==================== -->
+    <section class="page-view" id="page-servizi">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">CATALOGO LAVORAZIONI</span>
+          <h1>Servizi e Interventi</h1>
+          <p>Installazione, riparazione, automazione e sicurezza passiva per privati, negozi, condomini e capannoni industriali.</p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar" id="serviceFilters">
+            <button class="filter-btn active" data-filter="all">Tutte le lavorazioni</button>
+            <button class="filter-btn" data-filter="serrande">Serrande & Basculanti</button>
+            <button class="filter-btn" data-filter="automazioni">Automazioni & Motori</button>
+            <button class="filter-btn" data-filter="sicurezza">Sicurezza & Carpenteria</button>
+          </div>
+
+          <div class="cards-grid" id="allServicesGrid"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGINA 3: CHI SIAMO ==================== -->
+    <section class="page-view" id="page-azienda">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">LA NOSTRA REALTÀ</span>
+          <h1>Carli Serrande S.N.C.</h1>
+          <p>Esperienza pratica nella carpenteria metallica, nelle chiusure tecniche e nell’assistenza sul territorio ferrarese.</p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container about-grid">
+          <div class="about-card">
+            <h2>Costruito per durare, riparato per funzionare subito</h2>
+            <p>
+              <strong>Carli Serrande S.N.C.</strong> opera a Ferrara e in tutta la provincia offrendo un servizio completo su serrande avvolgibili, porte basculanti per garage, portoni sezionali, cancelli carrai e inferriate di sicurezza.
+            </p>
+            <p>
+              Collaboriamo ogni giorno con commercianti, amministratori di condominio, officine, magazzini e clienti privati che cercano un artigiano reperibile, puntuale e capace di risolvere sia la piccola riparazione meccanica sia l’impianto completo motorizzato.
+            </p>
+            <div class="stats-strip">
+              <div class="stat-item">
+                <strong>100%</strong>
+                <span>Lavorazioni su misura</span>
+              </div>
+              <div class="stat-item">
+                <strong>24/48h</strong>
+                <span>Tempi medi sopralluogo</span>
+              </div>
+              <div class="stat-item">
+                <strong>FE + Prov.</strong>
+                <span>Assistenza diretta in loco</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="info-panel">
+              <h3>Come lavoriamo in 4 step</h3>
+              <ol class="steps-list">
+                <li><strong>Contatto rapido:</strong> ci chiami o ci mandi un messaggio WhatsApp descrivendo il problema o la misura.</li>
+                <li><strong>Sopralluogo tecnico:</strong> verifichiamo ingombri, struttura esistente e tipologia di utilizzo.</li>
+                <li><strong>Preventivo chiaro:</strong> proposta dettagliata su materiali, motorizzazione e tempi di consegna.</li>
+                <li><strong>Posa e collaudo:</strong> installazione pulita, regolazione finecorsa e prova di sicurezza finale.</li>
+              </ol>
+              <a href="#preventivo" class="btn btn--primary btn--full" data-route="preventivo">Richiedi un Sopralluogo</a>
             </div>
           </div>
         </div>
-      </div>
+      </section>
     </section>
 
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow" id="sec-services-eyebrow"></span>
-          <h2 id="sec-services-title"></h2>
-          <p id="sec-services-sub"></p>
-        </div>
-        <div class="services-grid reveal" id="services-list" data-featured="true"></div>
-        <div style="margin-top:2rem;" class="reveal">
-          <a href="servizi.html" class="btn btn-ghost" id="sec-services-cta"></a>
+    <!-- ==================== PAGINA 4: PREVENTIVO & CONTATTI ==================== -->
+    <section class="page-view" id="page-preventivo">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">CONTATTO DIRETTO</span>
+          <h1>Preventivo & Pronto Intervento</h1>
+          <p>Compila i campi qui sotto: il sistema prepara automaticamente il messaggio tecnico pronto da inviare su WhatsApp.</p>
         </div>
       </div>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <form class="quote-form" id="whatsappQuoteForm">
+            <h2>Configura la tua richiesta</h2>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Nome e Cognome / Azienda *</label>
+                <input type="text" id="clientName" required placeholder="Es. Marco Rossi / Bar Centrale" />
+              </div>
+              <div class="form-group">
+                <label for="clientZone">Comune / Zona intervento *</label>
+                <input type="text" id="clientZone" required placeholder="Es. Ferrara centro, Pontelagoscuro..." />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="workType">Tipologia di intervento *</label>
+                <select id="workType" required>
+                  <option value="Riparazione / Sblocco serranda urgente">Riparazione / Sblocco serranda urgente</option>
+                  <option value="Motorizzazione serranda o basculante esistente">Motorizzazione serranda o basculante esistente</option>
+                  <option value="Nuova serranda negozio o garage">Nuova serranda negozio o garage</option>
+                  <option value="Sostituzione molle, rulli o serratura">Sostituzione molle, rulli o serratura</option>
+                  <option value="Inferriate, cancelli o carpenteria metallica">Inferriate, cancelli o carpenteria metallica</option>
+                  <option value="Manutenzione condominiale / aziendale">Manutenzione condominiale / aziendale</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="urgencyLevel">Urgenza</label>
+                <select id="urgencyLevel">
+                  <option value="Preventivo programmabile">Preventivo programmabile</option>
+                  <option value="Entro pochi giorni">Entro pochi giorni</option>
+                  <option value="URGENTE - Serranda bloccata">URGENTE - Serranda bloccata</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="workNotes">Dettagli (misure indicative, manuale o elettrica, problema riscontrato)</label>
+              <textarea id="workNotes" rows="4" placeholder="Es. Serranda negozio larga circa 3 metri, il motore ronza ma non sale..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Invia Richiesta su WhatsApp →</button>
+            <p class="form-note">Nota: dopo l'apertura di WhatsApp potrai allegare direttamente dalla chat eventuali foto della serranda o del motore.</p>
+          </form>
+
+          <aside class="contact-cards">
+            <div class="info-panel">
+              <h3>Recapiti Diretti</h3>
+              <p><strong>Telefono & WhatsApp:</strong><br /><a href="tel:+39336903131" class="inline-tel">336 903 131</a></p>
+              <p><strong>Sede & Area Operativa:</strong><br />Ferrara (FE) e comuni limitrofi</p>
+              <p><strong>Orari Ordinari:</strong><br />Lunedì – Venerdì: 08:00 – 12:30 / 14:30 – 18:30<br />Sabato mattina: su appuntamento</p>
+              <a href="tel:+39336903131" class="btn btn--outline-dark btn--full">Chiama Subito in Officina</a>
+            </div>
+          </aside>
+        </div>
+      </section>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow" id="sec-team-eyebrow"></span>
-          <h2 id="sec-team-title"></h2>
-          <p id="sec-team-sub"></p>
-        </div>
-        <div class="team-grid reveal" id="team-list"></div>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow" id="sec-reviews-eyebrow"></span>
-          <h2 id="sec-reviews-title"></h2>
-        </div>
-        <div class="reviews-grid reveal" id="reviews-list"></div>
-      </div>
-    </section>
   </main>
 
-  <div id="site-footer"></div>
-  <script src="config.js"></script>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CARLI SERRANDE S.N.C.</strong>
+        <p>Serrande avvolgibili, basculanti, automazioni e carpenteria metallica • Ferrara (FE)</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#servizi" data-route="servizi">Servizi</a>
+        <a href="#azienda" data-route="azienda">Chi Siamo</a>
+        <a href="#preventivo" data-route="preventivo">Preventivo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FISSA MOBILE -->
+  <div class="mobile-dock">
+    <a href="tel:+39336903131" class="mobile-dock__btn mobile-dock__btn--call">Chiama 336 903 131</a>
+    <a href="#preventivo" class="mobile-dock__btn mobile-dock__btn--wa" data-route="preventivo">Preventivo WA</a>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>
