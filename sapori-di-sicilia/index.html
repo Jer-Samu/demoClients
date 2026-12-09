@@ -3,28 +3,163 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catalogo &amp; Ordini Online</title>
+  <title>Sapori di Sicilia | Rosticceria, Gastronomia e Pasticceria Siciliana a Ferrara</title>
+  <meta name="description" content="Arancini, cannoli riempiti al momento, caponata, pasta alla Norma e specialità siciliane artigianali in Via de’ Romei 17a a Ferrara. Ordina da asporto su WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="announcement-bar" id="announcement-bar"></div>
-  <header class="site-header" id="site-header"></header>
 
-  <main id="home-main">
-    <section class="hero-section" id="hero-section"></section>
-
-    <div class="container" id="categories-wrap">
-      <div class="categories-strip" id="categories-strip"></div>
+  <!-- TOP INFO BAR -->
+  <div class="info-ribbon">
+    <div class="container info-ribbon__inner">
+      <span>Via de’ Romei 17a, Ferrara • Lun–Ven 8:00–13:00 / 15:00–19:00 • Sab 9:00–13:00 / 15:00–19:00</span>
+      <a href="tel:+393331133348">Ordini & Info: <strong>333 113 3348</strong></a>
     </div>
+  </div>
 
-    <section class="section-block" id="section-bestsellers"></section>
-    <section class="section-block section-alt" id="section-novelty"></section>
-    <section class="section-block" id="section-offers"></section>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#catalogo" class="brand">
+        <span class="brand__emblem" aria-hidden="true">☀</span>
+        <div>
+          <strong>Sapori di Sicilia</strong>
+          <small>Gastronomia & Rosticceria • Ferrara</small>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <a href="tel:+393331133348" class="btn btn--ghost">Chiama</a>
+        <button type="button" class="btn btn--primary" id="openCartBtn">
+          Il tuo Vassoio (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <span class="pill">4.8 ★ su Google • Centro Storico Ferrara</span>
+        <h1>La vera rosticceria e pasticceria siciliana, pronta da ritirare.</h1>
+        <p>
+          Arancini dorati al momento, cannoli riempiti espressi con ricotta di pecora, caponata della tradizione e primi piatti caldi. Componi il tuo ordine qui sotto e invialo direttamente su WhatsApp senza commissioni.
+        </p>
+        <div class="hero__buttons">
+          <a href="#catalogo" class="btn btn--primary">Sfoglia il Menù</a>
+          <a href="#dove-siamo" class="btn btn--outline">Orari e Indirizzo</a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Arancini_Siciliani.jpg/960px-Arancini_Siciliani.jpg"
+          alt="Arancini siciliani artigianali dorati"
+          loading="eager"
+        />
+        <div class="hero__caption">
+          <strong>Specialità del giorno</strong>
+          <span>Arancini al ragù, alla Norma e cannoli riempiti al momento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOGO PRODOTTI -->
+  <main class="section" id="catalogo">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div>
+          <h2>Menù & Specialità Artigianali</h2>
+          <p class="subtitle">Seleziona i pezzi o le porzioni che desideri: il totale si aggiorna automaticamente nel tuo vassoio.</p>
+        </div>
+
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Cerca arancino, cannolo, caponata..."
+            aria-label="Cerca nel menù"
+          />
+        </div>
+      </div>
+
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab-btn active" data-category="all">Tutto il Menù</button>
+        <button class="tab-btn" data-category="rosticceria">Rosticceria & Arancini</button>
+        <button class="tab-btn" data-category="gastronomia">Piatti Pronti & Contorni</button>
+        <button class="tab-btn" data-category="dolci">Pasticceria Siciliana</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
   </main>
 
-  <footer class="site-footer" id="site-footer"></footer>
+  <!-- SEZIONE INFO & ORARI -->
+  <section class="section section--warm" id="dove-siamo">
+    <div class="container info-grid">
+      <div class="info-card">
+        <h3>Dove Siamo</h3>
+        <p><strong>Sapori di Sicilia</strong><br />Via de’ Romei 17a, 44121 Ferrara (FE)</p>
+        <p>Nel cuore del centro storico di Ferrara, comodo per il ritiro rapido in pausa pranzo, merenda o cena.</p>
+        <a href="tel:+393331133348" class="btn btn--outline">Chiama 333 113 3348</a>
+      </div>
 
-  <script src="config.js"></script>
+      <div class="info-card">
+        <h3>Orari di Apertura</h3>
+        <ul class="hours-list">
+          <li><span>Lunedì – Venerdì</span><strong>08:00–13:00 / 15:00–19:00</strong></li>
+          <li><span>Sabato</span><strong>09:00–13:00 / 15:00–19:00</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>Vassoi per Feste & Uffici</h3>
+        <p>Organizzi un rinfresco, una laurea o una cena tra amici? Prepariamo vassoi misti di mini-arancini, panelle, pizzette e cannoli su prenotazione.</p>
+        <button type="button" class="btn btn--primary" id="openCartBtn2">Componi Ordine WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Sapori di Sicilia</strong> • Via de’ Romei 17a, Ferrara
+      </div>
+      <div>Tel & WhatsApp: <a href="tel:+393331133348">333 113 3348</a></div>
+    </div>
+  </footer>
+
+  <!-- DRAWER CARRELLO / VASSOIO WHATSAPP -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Riepilogo ordine">
+    <div class="cart-drawer__head">
+      <h3>Il tuo Vassoio da Asporto</h3>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Chiudi">✕</button>
+    </div>
+
+    <div class="cart-drawer__body" id="cartItemsContainer"></div>
+
+    <form class="cart-drawer__foot" id="checkoutForm">
+      <div class="cart-total">
+        <span>Totale indicativo</span>
+        <strong id="cartTotalPrice">€ 0,00</strong>
+      </div>
+
+      <input type="text" id="customerName" required placeholder="Il tuo nome *" />
+      <input type="text" id="pickupTime" required placeholder="Orario indicativo ritiro (es. oggi ore 13:15) *" />
+      <textarea id="orderNotes" rows="2" placeholder="Note (es. cannoli riempiti al momento, vaschetta separata...)"></textarea>
+
+      <button type="submit" class="btn btn--primary btn--full">Invia Ordine su WhatsApp →</button>
+    </form>
+  </aside>
+
   <script src="app.js"></script>
 </body>
 </html>
